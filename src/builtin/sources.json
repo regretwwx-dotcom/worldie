@@ -1,0 +1,66 @@
+[
+  {
+    "id": "featured",
+    "name": "精选推荐",
+    "subtitle": "足球 + 中文电视",
+    "icon": "sparkles",
+    "file": "精选推荐.m3u",
+    "remoteUrls": [],
+    "refreshable": false,
+    "note": "内置精选，随版本更新"
+  },
+  {
+    "id": "epl-seriea",
+    "name": "英超·意甲",
+    "subtitle": "海外直播 · 英超 / 意甲",
+    "icon": "trophy",
+    "file": "英超意甲.m3u",
+    "remoteUrls": [],
+    "refreshable": false,
+    "note": "内置精选，英超/意甲海外频道快照"
+  },
+  {
+    "id": "overseas",
+    "name": "海外综合",
+    "subtitle": "凤凰卫视 · 新闻 · 纪录片 · 娱乐",
+    "icon": "globe",
+    "file": "海外综合.m3u",
+    "remoteUrls": [],
+    "refreshable": false,
+    "note": "内置精选，凤凰卫视与海外公开频道快照"
+  },
+  {
+    "id": "cctv",
+    "name": "CCTV 央视",
+    "subtitle": "CCTV-1~17 · 5+ · CGTN",
+    "icon": "broadcast",
+    "file": "CCTV央视.m3u",
+    "remoteUrls": [],
+    "refreshable": false,
+    "note": "内置精选，CCTV 与 CGTN 公开频道快照"
+  },
+  {
+    "id": "sports",
+    "name": "足球·体育",
+    "subtitle": "全球足球与体育频道",
+    "icon": "football",
+    "file": "足球体育.m3u",
+    "remoteUrls": [
+      "https://iptv-org.github.io/iptv/categories/sports.m3u"
+    ],
+    "refreshable": true,
+    "remoteNote": "iptv-org 体育分类"
+  },
+  {
+    "id": "china",
+    "name": "中国电视",
+    "subtitle": "央卫视与地方台",
+    "icon": "tv",
+    "file": "中国电视.m3u",
+    "remoteUrls": [
+      "https://live.zbds.top/tv/iptv4.m3u"
+    ],
+    "refreshable": true,
+    "remoteNote": "live.zbds.top 公开列表"
+  }
+]

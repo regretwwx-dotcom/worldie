@@ -1,0 +1,523 @@
+{
+  "generatedAt": "2026-12-21",
+  "counts": {
+    "featured": 28,
+    "sports": 122,
+    "football": 104,
+    "otherSports": 18,
+    "china": 55,
+    "eplSeriea": 11,
+    "total": 263,
+    "overseas": 25,
+    "cctv": 22
+  },
+  "featured": [
+    {
+      "name": "FIFA+",
+      "group": "足球",
+      "source": "FIFA+ (1080p)"
+    },
+    {
+      "name": "FIFA+ 女足",
+      "group": "足球",
+      "source": "FIFA+ Women (720p)"
+    },
+    {
+      "name": "beIN SPORTS XTRA",
+      "group": "足球",
+      "source": "beIN SPORTS XTRA (1080p)"
+    },
+    {
+      "name": "CBS Golazo Network",
+      "group": "足球",
+      "source": "Golazo Network (720p)"
+    },
+    {
+      "name": "Red Bull TV",
+      "group": "足球",
+      "source": "Red Bull TV (1080p)"
+    },
+    {
+      "name": "Eurosport 1",
+      "group": "足球",
+      "source": "Eurosport 1 (1080p)"
+    },
+    {
+      "name": "Eurosport 2",
+      "group": "足球",
+      "source": "Eurosport 2 (1080p)"
+    },
+    {
+      "name": "Premier Sports 1",
+      "group": "足球",
+      "source": "Premier Sports 1 (1080p)"
+    },
+    {
+      "name": "DAZN 1 Spain",
+      "group": "足球",
+      "source": "DAZN 1 Spain"
+    },
+    {
+      "name": "Ziggo Sport",
+      "group": "足球",
+      "source": "Ziggo Sport SD (1080p)"
+    },
+    {
+      "name": "Futbol",
+      "group": "足球",
+      "source": "Futbol (1080p)"
+    },
+    {
+      "name": "El Canal del Futbol",
+      "group": "足球",
+      "source": "El Canal del Futbol (576p)"
+    },
+    {
+      "name": "TyC Sports",
+      "group": "足球",
+      "source": "TyC Sports (1080p)"
+    },
+    {
+      "name": "M4 Sport",
+      "group": "足球",
+      "source": "M4 Sport (1080p)"
+    },
+    {
+      "name": "Win+ Futbol",
+      "group": "足球",
+      "source": "Win+ Futbol (1080p)"
+    },
+    {
+      "name": "Match! Premier",
+      "group": "足球",
+      "source": "Match! Premier (576p)"
+    },
+    {
+      "name": "Sport 1 (Hungary)",
+      "group": "足球",
+      "source": "Sport 1 (Hungary)"
+    },
+    {
+      "name": "beIN SPORTS XTRA 西语",
+      "group": "足球",
+      "source": "beIN SPORTS XTRA en Espanol (1080p)"
+    },
+    {
+      "name": "CCTV-13 新闻",
+      "group": "中文电视",
+      "source": "CCTV13"
+    },
+    {
+      "name": "东方卫视",
+      "group": "中文电视",
+      "source": "东方卫视"
+    },
+    {
+      "name": "东方卫视 4K",
+      "group": "中文电视",
+      "source": "东方卫视4K"
+    },
+    {
+      "name": "湖南卫视",
+      "group": "中文电视",
+      "source": "湖南卫视"
+    },
+    {
+      "name": "浙江卫视",
+      "group": "中文电视",
+      "source": "浙江卫视"
+    },
+    {
+      "name": "安徽卫视",
+      "group": "中文电视",
+      "source": "安徽卫视"
+    },
+    {
+      "name": "黑龙江卫视",
+      "group": "中文电视",
+      "source": "黑龙江卫视"
+    },
+    {
+      "name": "东南卫视",
+      "group": "中文电视",
+      "source": "东南卫视"
+    },
+    {
+      "name": "甘肃卫视",
+      "group": "中文电视",
+      "source": "甘肃卫视"
+    },
+    {
+      "name": "吉林卫视",
+      "group": "中文电视",
+      "source": "吉林卫视"
+    }
+  ],
+  "eplSeriea": [
+    {
+      "name": "DAZN 1 Spain",
+      "group": "英超·意甲",
+      "source": "DAZN 1 Spain",
+      "note": "西班牙语；DAZN 西班牙有英超与意甲版权"
+    },
+    {
+      "name": "DAZN 3 Spain (1080p)",
+      "group": "英超·意甲",
+      "source": "DAZN 3 Spain",
+      "note": "DAZN 西班牙备用频道"
+    },
+    {
+      "name": "Premier Sports 1 (1080p)",
+      "group": "英超·意甲",
+      "source": "Premier Sports 1",
+      "note": "英语；英国 Premier Sports 播意甲，爱尔兰地区有 53 场英超"
+    },
+    {
+      "name": "Premier Sports 2 (Ireland) (720p)",
+      "group": "英超·意甲",
+      "source": "Premier Sports 2 (Ireland)",
+      "note": "英语"
+    },
+    {
+      "name": "beIN Sports English 2",
+      "group": "英超",
+      "source": "beIN Sports English 2",
+      "note": "英语；beIN 中东北非有英超全量版权"
+    },
+    {
+      "name": "Ziggo Sport SD (1080p)",
+      "group": "意甲",
+      "source": "Ziggo Sport",
+      "note": "荷兰语；Ziggo Sport 有 Serie A 版权"
+    },
+    {
+      "name": "Ziggo Sport 2 (1080p)",
+      "group": "意甲",
+      "source": "Ziggo Sport 2",
+      "note": "荷兰语"
+    },
+    {
+      "name": "Ziggo Sport 3 (1080p)",
+      "group": "意甲",
+      "source": "Ziggo Sport 3",
+      "note": "荷兰语"
+    },
+    {
+      "name": "Ziggo Sport 4 (720p)",
+      "group": "意甲",
+      "source": "Ziggo Sport 4",
+      "note": "荷兰语"
+    },
+    {
+      "name": "Ziggo Sport 5 (720p)",
+      "group": "意甲",
+      "source": "Ziggo Sport 5",
+      "note": "荷兰语"
+    },
+    {
+      "name": "Ziggo Sport 6 (1080p)",
+      "group": "意甲",
+      "source": "Ziggo Sport 6",
+      "note": "荷兰语"
+    }
+  ],
+  "overseas": [
+    {
+      "name": "凤凰中文 (720p)",
+      "group": "凤凰卫视",
+      "source": "官方 qctv.fengshows.cn / 0701pcc72",
+      "note": "凤凰卫视中文台，官方 CDN"
+    },
+    {
+      "name": "凤凰资讯 (720p)",
+      "group": "凤凰卫视",
+      "source": "官方 qctv.fengshows.cn / 0701pin72",
+      "note": "凤凰卫视资讯台，官方 CDN"
+    },
+    {
+      "name": "凤凰香港 (720p)",
+      "group": "凤凰卫视",
+      "source": "官方 qctv.fengshows.cn / 0701phk72",
+      "note": "凤凰卫视香港台，官方 CDN"
+    },
+    {
+      "name": "DW English (1080p)",
+      "group": "新闻",
+      "source": "iptv-org news / DW English",
+      "note": "德国之声英语新闻"
+    },
+    {
+      "name": "NHK World-Japan (1080p)",
+      "group": "新闻",
+      "source": "iptv-org news / NHK World-Japan",
+      "note": "日本 NHK 国际新闻"
+    },
+    {
+      "name": "ABC News Live (1080p)",
+      "group": "新闻",
+      "source": "iptv-org news / ABC News Live 1",
+      "note": "美国 ABC 新闻直播"
+    },
+    {
+      "name": "Arirang TV (1080p)",
+      "group": "新闻",
+      "source": "iptv-org news / Arirang TV",
+      "note": "韩国阿里郎国际台"
+    },
+    {
+      "name": "Bloomberg TV Asia (720p)",
+      "group": "新闻",
+      "source": "iptv-org news / Bloomberg TV Asia",
+      "note": "彭博财经亚洲频道"
+    },
+    {
+      "name": "WION (720p)",
+      "group": "新闻",
+      "source": "iptv-org news / WION",
+      "note": "印度 WION 英语新闻"
+    },
+    {
+      "name": "CNBC UK (1080p)",
+      "group": "新闻",
+      "source": "iptv-org news / CNBC UK",
+      "note": "CNBC 英国财经"
+    },
+    {
+      "name": "Africanews English (720p)",
+      "group": "新闻",
+      "source": "iptv-org news / Africanews English",
+      "note": "非洲新闻英语频道"
+    },
+    {
+      "name": "BBC Earth US (1080p)",
+      "group": "纪录片",
+      "source": "iptv-org documentary / BBC Earth US",
+      "note": "BBC Earth 自然纪录片"
+    },
+    {
+      "name": "CGTN Documentary (1080p)",
+      "group": "纪录片",
+      "source": "iptv-org documentary / CGTN Documentary",
+      "note": "CGTN 纪录频道"
+    },
+    {
+      "name": "Love Nature HD (1080p)",
+      "group": "纪录片",
+      "source": "iptv-org documentary / Love Nature HD",
+      "note": "自然与野生动物纪录片"
+    },
+    {
+      "name": "History Hit (1080p)",
+      "group": "纪录片",
+      "source": "iptv-org documentary / History Hit",
+      "note": "历史类纪录片"
+    },
+    {
+      "name": "Curiosity NOW (1080p)",
+      "group": "纪录片",
+      "source": "iptv-org documentary / Curiosity NOW EN",
+      "note": "科普纪录片"
+    },
+    {
+      "name": "Terra Mater WILD (1080p)",
+      "group": "纪录片",
+      "source": "iptv-org documentary / Terra Mater WILD",
+      "note": "自然野生动物纪录片"
+    },
+    {
+      "name": "China Travel (1080p)",
+      "group": "纪录片",
+      "source": "iptv-org documentary / China Travel",
+      "note": "CCTV+ 中国旅游人文"
+    },
+    {
+      "name": "Top Gear (1080p)",
+      "group": "娱乐",
+      "source": "iptv-org entertainment / Top Gear",
+      "note": "汽车节目"
+    },
+    {
+      "name": "The Graham Norton Show (1080p)",
+      "group": "娱乐",
+      "source": "iptv-org entertainment / The Graham Norton Show",
+      "note": "英国脱口秀"
+    },
+    {
+      "name": "Entertainment Tonight (1080p)",
+      "group": "娱乐",
+      "source": "iptv-org entertainment / Entertainment Tonight",
+      "note": "娱乐新闻"
+    },
+    {
+      "name": "Heartland (1080p)",
+      "group": "娱乐",
+      "source": "iptv-org entertainment / Heartland",
+      "note": "家庭剧集频道"
+    },
+    {
+      "name": "People Are Awesome (720p)",
+      "group": "娱乐",
+      "source": "iptv-org entertainment / People Are Awesome",
+      "note": "极限与创意短视频"
+    },
+    {
+      "name": "Great Entertainment Television (720p)",
+      "group": "娱乐",
+      "source": "iptv-org entertainment / Great Entertainment Television",
+      "note": "经典剧集喜剧"
+    },
+    {
+      "name": "Comedy Central France (720p)",
+      "group": "娱乐",
+      "source": "iptv-org entertainment / Comedy Central France",
+      "note": "法语喜剧频道"
+    }
+  ],
+  "cctv": [
+    {
+      "name": "CCTV-1 综合",
+      "group": "综合",
+      "source": "公开 IPTV 镜像 shangyan-livod-cdn.cmsrict.com",
+      "note": "中央电视台综合频道"
+    },
+    {
+      "name": "CCTV-2 财经",
+      "group": "综合",
+      "source": "公开 IPTV 镜像 shangyan-livod-cdn.cmsrict.com",
+      "note": "中央电视台财经频道"
+    },
+    {
+      "name": "CCTV-3 综艺",
+      "group": "综合",
+      "source": "公开 IPTV 镜像 shangyan-livod-cdn.cmsrict.com",
+      "note": "中央电视台综艺频道"
+    },
+    {
+      "name": "CCTV-4 中文国际",
+      "group": "综合",
+      "source": "公开 IPTV 镜像 shangyan-livod-cdn.cmsrict.com",
+      "note": "中央电视台中文国际频道（亚洲版）"
+    },
+    {
+      "name": "CCTV-5 体育",
+      "group": "体育",
+      "source": "公开 IPTV 镜像 shangyan-livod-cdn.cmsrict.com",
+      "note": "中央电视台体育频道"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "group": "体育",
+      "source": "公开 IPTV 镜像 38.75.136.137:98",
+      "note": "中央电视台体育赛事频道"
+    },
+    {
+      "name": "CCTV-16 奥林匹克",
+      "group": "体育",
+      "source": "公开 IPTV 镜像 38.75.136.137:98",
+      "note": "中央电视台奥林匹克频道，4K 标识流"
+    },
+    {
+      "name": "CCTV-6 电影",
+      "group": "电影·电视剧",
+      "source": "公开 IPTV 镜像 shangyan-livod-cdn.cmsrict.com",
+      "note": "中央电视台电影频道"
+    },
+    {
+      "name": "CCTV-8 电视剧",
+      "group": "电影·电视剧",
+      "source": "公开 IPTV 镜像 shangyan-livod-cdn.cmsrict.com",
+      "note": "中央电视台电视剧频道"
+    },
+    {
+      "name": "CCTV-7 国防军事",
+      "group": "新闻·专题",
+      "source": "公开 IPTV 镜像 shangyan-livod-cdn.cmsrict.com",
+      "note": "中央电视台国防军事频道"
+    },
+    {
+      "name": "CCTV-9 纪录",
+      "group": "新闻·专题",
+      "source": "公开 IPTV 镜像 shangyan-livod-cdn.cmsrict.com",
+      "note": "中央电视台纪录频道"
+    },
+    {
+      "name": "CCTV-10 科教",
+      "group": "新闻·专题",
+      "source": "公开 IPTV 镜像 shangyan-livod-cdn.cmsrict.com",
+      "note": "中央电视台科教频道"
+    },
+    {
+      "name": "CCTV-11 戏曲",
+      "group": "新闻·专题",
+      "source": "公开 IPTV 镜像 shangyan-livod-cdn.cmsrict.com",
+      "note": "中央电视台戏曲频道"
+    },
+    {
+      "name": "CCTV-12 社会与法",
+      "group": "新闻·专题",
+      "source": "公开 IPTV 镜像 shangyan-livod-cdn.cmsrict.com",
+      "note": "中央电视台社会与法频道"
+    },
+    {
+      "name": "CCTV-13 新闻",
+      "group": "新闻·专题",
+      "source": "公开 IPTV 镜像 shangyan-livod-cdn.cmsrict.com",
+      "note": "中央电视台新闻频道"
+    },
+    {
+      "name": "CCTV-14 少儿",
+      "group": "新闻·专题",
+      "source": "公开 IPTV 镜像 shangyan-livod-cdn.cmsrict.com",
+      "note": "中央电视台少儿频道"
+    },
+    {
+      "name": "CCTV-15 音乐",
+      "group": "新闻·专题",
+      "source": "公开 IPTV 镜像 shangyan-livod-cdn.cmsrict.com",
+      "note": "中央电视台音乐频道"
+    },
+    {
+      "name": "CCTV-17 农业农村",
+      "group": "新闻·专题",
+      "source": "公开 IPTV 镜像 shangyan-livod-cdn.cmsrict.com",
+      "note": "中央电视台农业农村频道"
+    },
+    {
+      "name": "CGTN",
+      "group": "CGTN",
+      "source": "CGTN 官方公开流 english-livetx.cgtn.com",
+      "note": "CGTN 英语频道"
+    },
+    {
+      "name": "CGTN Documentary",
+      "group": "CGTN",
+      "source": "CGTN 官方公开流 english-livetx.cgtn.com",
+      "note": "CGTN 纪录频道"
+    },
+    {
+      "name": "CGTN Español",
+      "group": "CGTN",
+      "source": "CGTN 官方公开流 espanol-liveali.cgtn.com",
+      "note": "CGTN 西班牙语频道"
+    },
+    {
+      "name": "CGTN Arabic",
+      "group": "CGTN",
+      "source": "CGTN 官方公开流 arabic-liveali.cgtn.com",
+      "note": "CGTN 阿拉伯语频道"
+    }
+  ],
+  "origins": {
+    "sports": "https://iptv-org.github.io/iptv/categories/sports.m3u",
+    "china": "https://live.zbds.top/tv/iptv4.m3u",
+    "mirrorsTried": [
+      "https://m3u.ibert.me/fmml_itv.m3u",
+      "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u",
+      "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u"
+    ],
+    "eplSeriea": "https://iptv-org.github.io/iptv/categories/sports.m3u",
+    "overseas": "https://iptv-org.github.io/iptv/categories/news.m3u + documentary.m3u + entertainment.m3u；凤凰卫视官方 fengshows CDN",
+    "cctv": "公开 IPTV 镜像 shangyan-livod-cdn.cmsrict.com（CCTV-1~15、17）+ 38.75.136.137:98（CCTV-5+、CCTV-16）+ CGTN 官方公开流 english-livetx.cgtn.com / espanol-liveali.cgtn.com / arabic-liveali.cgtn.com"
+  }
+}

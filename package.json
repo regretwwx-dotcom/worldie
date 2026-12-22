@@ -1,0 +1,20 @@
+{
+  "name": "worldie-player",
+  "productName": "Worldie",
+  "version": "1.5.1",
+  "private": true,
+  "description": "Worldie — Mac 上的直播/视频播放器，支持 M3U 视频源、足球与电视直播、AI 实时语音与字幕翻译",
+  "main": "src/main.js",
+  "author": "Worldie",
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/run.js",
+    "shot": "node scripts/screenshot.js",
+    "selftest": "node scripts/selftest.js",
+    "pack": "node scripts/pack.js"
+  },
+  "devDependencies": {
+    "electron": "33.4.11",
+    "@electron/packager": "20.3.1"
+  }
+}
