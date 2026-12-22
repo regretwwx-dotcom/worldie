@@ -1836,7 +1836,7 @@ function aboutTabHTML() {
   const refreshable = builtins.filter((b) => b.refreshable).length;
   return `
   <div class="form-section">
-    <div class="sec-head"><h3>关于 Worldie</h3><p>为 Mac 打造的直播 / 本地视频播放器，内置足球、体育与中文电视频道，并支持实时语音与字幕翻译。</p></div>
+    <div class="sec-head"><h3>关于 Worldie</h3><p>为 ${appInfo.platform === 'win32' ? 'Windows' : 'Mac'} 打造的直播 / 本地视频播放器，内置足球、体育与中文电视频道，并支持实时语音与字幕翻译。</p></div>
     <div class="about-grid">
       <span class="k">应用版本</span><span class="v">v${esc(appInfo.version || '1.0.0')}</span>
       <span class="k">数据目录</span><span class="v">${esc(appInfo.dataDir || '—')}</span>

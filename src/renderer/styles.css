@@ -67,6 +67,8 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .brand-name { font-size: 15px; font-weight: 800; letter-spacing: 0.1px; color: #f4f9fd; }
 .brand-sub { font-size: 10.5px; color: var(--faint); letter-spacing: 0.3px; }
 .titlebar-spacer { flex: 1; }
+/* Windows：给右上角系统窗口按钮（最小化 / 最大化 / 关闭）留出位置 */
+html.platform-win .titlebar { padding: 0 156px 0 18px; }
 
 .ai-pill {
   height: 30px;

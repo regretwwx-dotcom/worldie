@@ -682,6 +682,7 @@ function buildMenu() {
 
 function createWindow() {
   const saved = state.window || {};
+  const isMac = process.platform === 'darwin';
   const win = new BrowserWindow({
     width: saved.width || 1400,
     height: saved.height || 900,
@@ -691,8 +692,13 @@ function createWindow() {
     minHeight: 720,
     title: 'Worldie',
     backgroundColor: '#0b0e13',
-    titleBarStyle: 'hiddenInset',
-    trafficLightPosition: { x: 18, y: 19 },
+    ...(isMac
+      ? { titleBarStyle: 'hiddenInset', trafficLightPosition: { x: 18, y: 19 } }
+      : {
+          titleBarStyle: 'hidden',
+          titleBarOverlay: { color: '#0b0e13', symbolColor: '#9fb4c9', height: 54 },
+          autoHideMenuBar: true,
+        }),
     show: false,
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),
@@ -709,6 +715,9 @@ function createWindow() {
   mainWindow = win;
   if (saved.x === undefined || saved.y === undefined) win.center();
   win.webContents.setUserAgent(UA);
+  win.webContents.on('did-finish-load', () => {
+    if (!isMac) win.webContents.executeJavaScript("document.documentElement.classList.add('platform-win')").catch(() => {});
+  });
   win.loadFile(path.join(__dirname, 'renderer', 'index.html'));
 
   win.once('ready-to-show', () => win.show());

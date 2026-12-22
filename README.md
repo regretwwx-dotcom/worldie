@@ -1,9 +1,9 @@
 # Worldie
 
-一个跑在 Mac 上的直播 / 视频播放器：既能播放 M3U / M3U8 视频源里的足球直播和电视直播，也能播放本地视频；并内置「实时语音翻译」和「内嵌字幕翻译」，AI 接口可以在设置里自由填写（OpenAI / Whisper 兼容协议）。
+一个跑在 Mac 和 Windows 上的直播 / 视频播放器：既能播放 M3U / M3U8 视频源里的足球直播和电视直播，也能播放本地视频；并内置「实时语音翻译」和「内嵌字幕翻译」，AI 接口可以在设置里自由填写（OpenAI / Whisper 兼容协议）。
 
-- 版本：1.5.1
-- 适用系统：macOS 13.7.8（Intel x86_64，本机实测）；打包产物为 Intel x64 版
+- 版本：1.5.2
+- 适用系统：macOS 13.7.8（Intel x86_64，本机实测）；Windows 10 / 11 x64 便携版（已打包与内容校验，未在 Windows 实机运行）
 - 技术栈：Electron 33 + 原生 HTML/CSS/JS + hls.js 1.7.5（本地内置，不依赖外网 CDN）
 
 ![首页](screenshots/01-home-idle.png)
@@ -14,11 +14,20 @@
 
 ### 用打包好的应用（推荐）
 
-1. 解压 `Worldie-1.5.1-mac-intel.zip`，把 `Worldie.app` 拖进「应用程序」。
+**macOS**
+
+1. 解压 `Worldie-1.5.2-mac-intel.zip`，把 `Worldie.app` 拖进「应用程序」。
 2. 这个版本只做了本机 ad-hoc 签名，没有做 Apple 公证。第一次打开时：
    - 在「应用程序」里 **右键 → 打开 → 打开**；或者
    - 在终端执行：`xattr -dr com.apple.quarantine /Applications/Worldie.app`
 3. 首次启动会请求访问网络（拉取公开播放列表），允许即可。
+
+**Windows（便携版，免安装）**
+
+1. 解压 `Worldie-1.5.2-win-x64.zip` 到任意文件夹（例如 `D:\Worldie`）。
+2. 双击 `Worldie.exe` 运行。未做代码签名，Windows SmartScreen 可能提示「已保护你的电脑」，点 **更多信息 → 仍要运行** 即可。
+3. 数据保存在 `%APPDATA%\WhocarePlayer`（与旧名版本一致，收藏、自定义源、AI 配置会保留）。
+4. 便携版已自带 Electron（Chromium）运行时，无需另外安装运行环境；首次启动会请求联网拉取公开播放列表。
 
 ### 从源码运行
 
@@ -31,10 +40,12 @@ npm start          # 启动开发版
 ### 重新打包（可选）
 
 ```bash
-npm run pack       # 生成 dist/Worldie-darwin-x64/Worldie.app 与根目录 zip
+npm run pack       # 只打 macOS：dist/Worldie-darwin-x64/Worldie.app + Worldie-<version>-mac-intel.zip
+npm run pack:win   # 只打 Windows：dist/Worldie-win32-x64/Worldie.exe + Worldie-<version>-win-x64.zip
+npm run pack:all   # 同时打两个平台
 ```
 
-打包使用 `@electron/packager`，主要参数在 `scripts/pack.js`：`name=Worldie`、`executableName=Worldie`、`appBundleId=com.worldie.player`、`platform=darwin`、`arch=x64`、`asar=true`、ad-hoc 签名 `codesign --deep -`。
+打包使用 `@electron/packager`，主要参数在 `scripts/pack.js`：`name=Worldie`、`executableName=Worldie`、`appBundleId=com.worldie.player`、`asar=true`、`arch=x64`；macOS 用 `icon.icns` + ad-hoc 签名 `codesign --deep -`，Windows 用 `icon.ico` 并通过纯 JS 的 `resedit` 写入 exe 图标 / 版本信息（不依赖 Wine）。Windows 产物为免安装便携目录，未签名。
 
 ---
 
@@ -282,11 +293,11 @@ WhocarePlayer/   # 项目文件夹沿用旧名，应用产品名为 Worldie
 │   ├── main.js / preload.js
 │   ├── builtin/            内置六份 M3U 与 sources.json
 │   └── renderer/           index.html / styles.css / app.js + vendor/hls.min.js
-├── assets/                 icon.icns、icon_1024.png、icon-src.png
+├── assets/                 icon.icns（macOS）、icon.ico（Windows）、icon_1024.png、icon-src.png
 ├── scripts/                run.js / selftest*.js / screenshot.js / shot-flow.js / pack.js
 ├── screenshots/            13 张界面截图
 ├── 视频源/                 可单独取用的 M3U、源清单.json、视频源说明.md
-├── dist/                   打包输出（运行 npm run pack 后生成）
+├── dist/                   打包输出（运行 npm run pack / pack:win / pack:all 后生成）
 ├── README.md
 └── package.json
 ```
