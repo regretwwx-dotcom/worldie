@@ -1,4 +1,4 @@
-# Worldie（项目文件夹沿用 WhocarePlayer）
+# Worldie
 
 一个跑在 Mac 上的直播 / 视频播放器：既能播放 M3U / M3U8 视频源里的足球直播和电视直播，也能播放本地视频；并内置「实时语音翻译」和「内嵌字幕翻译」，AI 接口可以在设置里自由填写（OpenAI / Whisper 兼容协议）。
 
